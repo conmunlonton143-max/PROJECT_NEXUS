@@ -1,0 +1,14 @@
+torch>=2.5.0
+transformers>=4.47.0
+accelerate>=1.0.0
+peft>=0.14.0
+safetensors>=0.4.5
+huggingface_hub>=0.26.0
+llama-cpp-python>=0.3.0
+PySide6>=6.8.0
+psutil>=6.0.0
+aiosqlite>=0.20.0
+numpy>=2.0.0
+tiktoken>=0.8.0
+pytest>=8.0.0
+pyinstaller>=6.10.0

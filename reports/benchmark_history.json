@@ -1,0 +1,27 @@
+[
+  {
+    "run_id": "ba61ddc4",
+    "model_name": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+    "timestamp": 1795884887.752384,
+    "python_programming": 1.0,
+    "logic_reasoning": 1.0,
+    "mathematics": 1.0,
+    "instruction_following": 1.0,
+    "error_correction": 1.0,
+    "general_knowledge": 0.5,
+    "context_retention": 1.0,
+    "token_efficiency": 1.0,
+    "overall_score": 0.95,
+    "pass_rate": 0.9230769230769231,
+    "error_rate": 0.07692307692307693,
+    "avg_tokens_per_task": 38.92307692307692,
+    "avg_tps": 3.129598619200606,
+    "ram_gb": 12.12,
+    "vram_gb": 0.0,
+    "total_tasks": 13,
+    "passed_tasks": 12,
+    "failed_tasks": 1,
+    "duration_sec": 139.07273697853088,
+    "notes": ""
+  }
+]

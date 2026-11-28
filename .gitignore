@@ -1,0 +1,14 @@
+venv/
+models/*.gguf
+models/*.bin
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+.pytest_cache/
+memory/*.db
+memory/*.db-*
+logs/
+checkpoints/
+experiments/

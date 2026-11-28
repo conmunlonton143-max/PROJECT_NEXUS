@@ -1,0 +1,17 @@
+name: PROJECT_NEXUS
+options:
+  bundleIdPrefix: com.nexus
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  PROJECT_NEXUS:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nexus.mobile
+        INFOPLIST_FILE: Sources/Info.plist
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_ALLOWED: "NO"

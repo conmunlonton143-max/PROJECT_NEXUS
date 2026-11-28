@@ -1,0 +1,20 @@
+{
+  "model_id": "qwen2.5-7b-instruct-q4_k_m",
+  "backend": "llamacpp",
+  "quantization": "Q4_K_M",
+  "n_gpu_layers": -1,
+  "n_ctx": 4096,
+  "n_threads": 6,
+  "max_context_tokens": 3000,
+  "max_output_tokens": 1024,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "ram_limit_gb": 8.0,
+  "vram_limit_gb": 6.5,
+  "sandbox_require_approval": true,
+  "auto_checkpoint": true,
+  "acceptance_threshold": 0.60,
+  "models_dir": "D:/PROJECT_NEXUS/models",
+  "checkpoints_dir": "D:/PROJECT_NEXUS/checkpoints",
+  "antigravity_bridge_port": 8765
+}

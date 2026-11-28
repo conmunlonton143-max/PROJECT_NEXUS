@@ -1,0 +1,12 @@
+{
+  "qwen2.5-7b-instruct-q4_k_m": {
+    "id": "qwen2.5-7b-instruct-q4_k_m",
+    "name": "Qwen2.5-7B-Instruct (Q4_K_M)",
+    "path": "D:\\PROJECT_NEXUS\\models\\Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+    "size_gb": 4.68,
+    "type": "chat+coding",
+    "verified": true,
+    "md5": "",
+    "installed_at": "2026-11-28T23:04:41.812877"
+  }
+}
