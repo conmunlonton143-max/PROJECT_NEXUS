@@ -67,7 +67,7 @@ struct ContentView: View {
         URLSession.shared.dataTask(with: url) { data, _, err in
             DispatchQueue.main.async {
                 if let err = err { statusText = "Lỗi: \(err.localizedDescription)"; return }
-                statusText = String(data: data ?? Data(), encoding: .utf-8) ?? "OK"
+                statusText = String(data: data ?? Data(), encoding: .utf8) ?? "OK"
             }
         }.resume()
     }
